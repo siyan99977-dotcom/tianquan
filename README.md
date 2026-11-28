@@ -1,16 +1,15 @@
-# 神羽 · 天权 / Shenyu Tianquan
+# 神羽 · 天权（灵动岛）
 
 **Android 轻量化灵动岛（Root 原生 ELF + Vulkan + Dear ImGui）**
-**A lightweight Dynamic Island for rooted Android (native ELF + Vulkan + Dear ImGui)**
 
-- 作者 / Author：肆厌
-- 系列索引 / Series index：[siyan99977-dotcom/shenyu](https://github.com/siyan99977-dotcom/shenyu)
-- 本仓库 / Repository：[siyan99977-dotcom/tianquan](https://github.com/siyan99977-dotcom/tianquan)
-- 当前版本 / Version：**1.1.9**
-- 许可 / License：源码公开，**非商业许可**（见 [LICENSE](LICENSE) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)）
-- 联系 / Contact：**QQ 3782073674**
+- 作者：肆厌
+- 系列索引：[siyan99977-dotcom/shenyu](https://github.com/siyan99977-dotcom/shenyu)
+- 本仓库：[siyan99977-dotcom/tianquan](https://github.com/siyan99977-dotcom/tianquan)
+- 当前版本：**1.1.9**
+- 许可：源码公开，**非商业许可**（见 [LICENSE](LICENSE) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)）
+- 联系：**QQ 3782073674**
 
-> 注意：本仓库是源码公开（source-available），不是 OSI 定义的开源许可；禁止商业使用，二次分发请保留 LICENSE。
+> 注意：本仓库是源码公开，不是 OSI 定义的开源许可；禁止商业使用，二次分发请保留 LICENSE。
 
 ---
 
